@@ -1,0 +1,6 @@
+{
+  "name": "한솔종합부러쉬",
+  "description": "산업용·특수 브러쉬 설계 및 맞춤 제작 전문 기업 한솔종합부러쉬 공식 웹사이트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
